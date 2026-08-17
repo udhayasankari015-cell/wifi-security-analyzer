@@ -1,0 +1,92 @@
+[
+    {
+        "ssid": "HomeWiFi",
+        "bssid": "AA:BB:CC:11:22:33",
+        "channel": "6",
+        "frequency": "2437",
+        "signal": "-45",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP"
+    },
+    {
+        "ssid": "OfficeWiFi",
+        "bssid": "AA:BB:CC:44:55:66",
+        "channel": "36",
+        "frequency": "5180",
+        "signal": "-52",
+        "security": "WPA3-SAE",
+        "cipher": "CCMP"
+    },
+    {
+        "ssid": "OldNetwork",
+        "bssid": "AA:BB:CC:77:88:99",
+        "channel": "11",
+        "frequency": "2462",
+        "signal": "-68",
+        "security": "WPA/TKIP",
+        "cipher": "TKIP"
+    },
+    {
+        "ssid": "FreeWiFi",
+        "bssid": "AA:BB:CC:AA:BB:CC",
+        "channel": "1",
+        "frequency": "2412",
+        "signal": "-72",
+        "security": "OPEN",
+        "cipher": ""
+    },
+    {
+        "ssid": "CampusNet",
+        "bssid": "AA:BB:CC:12:34:56",
+        "channel": "6",
+        "frequency": "2437",
+        "signal": "-57",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP"
+    },
+    {
+        "ssid": "GuestNetwork",
+        "bssid": "AA:BB:CC:23:45:67",
+        "channel": "11",
+        "frequency": "2462",
+        "signal": "-63",
+        "security": "OPEN",
+        "cipher": ""
+    },
+    {
+        "ssid": "SecureLab",
+        "bssid": "AA:BB:CC:34:56:78",
+        "channel": "44",
+        "frequency": "5220",
+        "signal": "-49",
+        "security": "WPA3-SAE",
+        "cipher": "CCMP"
+    },
+    {
+        "ssid": "LegacyRouter",
+        "bssid": "AA:BB:CC:45:67:89",
+        "channel": "1",
+        "frequency": "2412",
+        "signal": "-70",
+        "security": "WPA/TKIP",
+        "cipher": "TKIP"
+    },
+    {
+        "ssid": "CafeWiFi",
+        "bssid": "AA:BB:CC:56:78:90",
+        "channel": "6",
+        "frequency": "2437",
+        "signal": "-61",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP"
+    },
+    {
+        "ssid": "EngineeringNet",
+        "bssid": "AA:BB:CC:67:89:01",
+        "channel": "149",
+        "frequency": "5745",
+        "signal": "-55",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP"
+    }
+]

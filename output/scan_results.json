@@ -1,0 +1,180 @@
+[
+    {
+        "ssid": "HomeWiFi",
+        "bssid": "AA:BB:CC:11:22:33",
+        "channel": "6",
+        "frequency": "2437",
+        "band": "2.4 GHz",
+        "signal": "-45",
+        "signal_quality": "EXCELLENT",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP",
+        "possible_mac_randomization": true,
+        "score": 100,
+        "rating": "STRONG",
+        "vulnerabilities": []
+    },
+    {
+        "ssid": "OfficeWiFi",
+        "bssid": "AA:BB:CC:44:55:66",
+        "channel": "36",
+        "frequency": "5180",
+        "band": "5 GHz",
+        "signal": "-52",
+        "signal_quality": "GOOD",
+        "security": "WPA3-SAE",
+        "cipher": "CCMP",
+        "possible_mac_randomization": true,
+        "score": 100,
+        "rating": "STRONG",
+        "vulnerabilities": []
+    },
+    {
+        "ssid": "OldNetwork",
+        "bssid": "AA:BB:CC:77:88:99",
+        "channel": "11",
+        "frequency": "2462",
+        "band": "2.4 GHz",
+        "signal": "-68",
+        "signal_quality": "FAIR",
+        "security": "WPA/TKIP",
+        "cipher": "TKIP",
+        "possible_mac_randomization": true,
+        "score": 85,
+        "rating": "GOOD",
+        "vulnerabilities": [
+            {
+                "name": "Weak TKIP Encryption",
+                "severity": "HIGH",
+                "deduction": 15,
+                "recommendation": "Replace TKIP with AES/CCMP."
+            }
+        ]
+    },
+    {
+        "ssid": "FreeWiFi",
+        "bssid": "AA:BB:CC:AA:BB:CC",
+        "channel": "1",
+        "frequency": "2412",
+        "band": "2.4 GHz",
+        "signal": "-72",
+        "signal_quality": "WEAK",
+        "security": "OPEN",
+        "cipher": "",
+        "possible_mac_randomization": true,
+        "score": 85,
+        "rating": "GOOD",
+        "vulnerabilities": [
+            {
+                "name": "Open Network",
+                "severity": "HIGH",
+                "deduction": 15,
+                "recommendation": "Enable WPA2 or WPA3 encryption."
+            }
+        ]
+    },
+    {
+        "ssid": "CampusNet",
+        "bssid": "AA:BB:CC:12:34:56",
+        "channel": "6",
+        "frequency": "2437",
+        "band": "2.4 GHz",
+        "signal": "-57",
+        "signal_quality": "GOOD",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP",
+        "possible_mac_randomization": true,
+        "score": 100,
+        "rating": "STRONG",
+        "vulnerabilities": []
+    },
+    {
+        "ssid": "GuestNetwork",
+        "bssid": "AA:BB:CC:23:45:67",
+        "channel": "11",
+        "frequency": "2462",
+        "band": "2.4 GHz",
+        "signal": "-63",
+        "signal_quality": "FAIR",
+        "security": "OPEN",
+        "cipher": "",
+        "possible_mac_randomization": true,
+        "score": 85,
+        "rating": "GOOD",
+        "vulnerabilities": [
+            {
+                "name": "Open Network",
+                "severity": "HIGH",
+                "deduction": 15,
+                "recommendation": "Enable WPA2 or WPA3 encryption."
+            }
+        ]
+    },
+    {
+        "ssid": "SecureLab",
+        "bssid": "AA:BB:CC:34:56:78",
+        "channel": "44",
+        "frequency": "5220",
+        "band": "5 GHz",
+        "signal": "-49",
+        "signal_quality": "EXCELLENT",
+        "security": "WPA3-SAE",
+        "cipher": "CCMP",
+        "possible_mac_randomization": true,
+        "score": 100,
+        "rating": "STRONG",
+        "vulnerabilities": []
+    },
+    {
+        "ssid": "LegacyRouter",
+        "bssid": "AA:BB:CC:45:67:89",
+        "channel": "1",
+        "frequency": "2412",
+        "band": "2.4 GHz",
+        "signal": "-70",
+        "signal_quality": "FAIR",
+        "security": "WPA/TKIP",
+        "cipher": "TKIP",
+        "possible_mac_randomization": true,
+        "score": 85,
+        "rating": "GOOD",
+        "vulnerabilities": [
+            {
+                "name": "Weak TKIP Encryption",
+                "severity": "HIGH",
+                "deduction": 15,
+                "recommendation": "Replace TKIP with AES/CCMP."
+            }
+        ]
+    },
+    {
+        "ssid": "CafeWiFi",
+        "bssid": "AA:BB:CC:56:78:90",
+        "channel": "6",
+        "frequency": "2437",
+        "band": "2.4 GHz",
+        "signal": "-61",
+        "signal_quality": "FAIR",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP",
+        "possible_mac_randomization": true,
+        "score": 100,
+        "rating": "STRONG",
+        "vulnerabilities": []
+    },
+    {
+        "ssid": "EngineeringNet",
+        "bssid": "AA:BB:CC:67:89:01",
+        "channel": "149",
+        "frequency": "5745",
+        "band": "5 GHz",
+        "signal": "-55",
+        "signal_quality": "GOOD",
+        "security": "WPA2-PSK",
+        "cipher": "CCMP",
+        "possible_mac_randomization": true,
+        "score": 100,
+        "rating": "STRONG",
+        "vulnerabilities": []
+    }
+]
